@@ -1,0 +1,64 @@
+    .navbar a:hover , 
+    .location:hover,
+    .language:hover,
+    .account:hover,
+    .returns:hover,
+    .cart:hover,
+    .navbar-toggler:hover{
+
+      cursor: pointer;
+      border: 1px solid white;
+    }
+     .offcanvas-header{
+      background-color: #232f3e;
+     }
+
+     .btn-group ul li a:hover{
+      background-color: rgb(60, 60, 244);
+      color: white;
+     }
+
+   .card-body p:hover{
+
+    cursor: pointer;
+    color: brown;
+
+   } 
+    
+.card:hover{
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.15);
+     cursor: pointer;
+}
+
+.dropdown{
+    display:none;
+    position:absolute;
+    top:100%;
+    right:0;
+    height: 400px;
+    width:500px;
+    background:#fff;
+    border:1px solid #ddd;
+    box-shadow:0 4px 10px rgba(0,0,0,.3);
+    z-index:1000;
+}
+
+/* Show on hover */
+.account:hover .dropdown{
+    display:flex;
+    flex-direction: column;
+}
+
+.left{
+    width:45%;
+}
+
+.content span:hover{
+  color: orangered;
+}
+
+.right{
+    width:55%;
+    border-left:1px solid #ddd;
+    padding-left:25px;
+}

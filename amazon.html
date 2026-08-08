@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>amazon-clone</title>
+<!-- BOOTSTRAP -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <!-- CSS -->
+  <link rel="stylesheet" href="css/amazon.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+  <div class="container-fluid ">
+
+    <!-- HEADER RESPONSIVE IN MOBILE-->
+     <div class="row d-flex flex-column d-block  d-md-none d-lg-none" style=" background-color: #232F3E; overflow: hidden;">
+        <div class="row d-flex flex-nowrap  text-white  " style="overflow: hidden;">
+          <button class="btn  text-white p-1 mt-3 ms-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop" aria-controls="staticBackdrop" style="width: 30px; height: 30px;">
+            ☰
+          </button>
+
+          <div class="offcanvas w-75 offcanvas-start" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop" aria-labelledby="staticBackdropLabel">
+            <div class="offcanvas-header  text-white">
+              <i class="bi bi-person-circle me-2"></i>
+              <h3 class="offcanvas-title" id="offcanvasScrollingLabel">
+                Hello , Sign in
+              </h3>
+              <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-theme="dark" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body ms-3">
+              <h4> Trending</h4>
+              <p>Best Sellers</p>
+              <p>New Releases</p>
+              <hr>
+
+              <h4>Digital Content and Devices</h4>
+              <p>Echo & Alexa</p>
+              <p>Fire TV</p>
+              <p>Kindle E-Readers & eBooks</p>
+              <p>Audible Audiobooks</p>
+              <p>Amazon Prime Video</p>
+              <p>Amazon Music</p>
+              <hr>
+
+              <h4>Shop by Category</h4>
+              <p>Mobiles , Computers</p>
+              <p>TV , Appliances , Electronics</p>
+              <p>Men's Fashion</p>
+              <p>Women's Fashion</p>
+              <hr>
+
+              <h4>Programmes & Features </h4>
+              <p>Gift Cards & Mobile Recharge </p>
+              <p>Amazon Launchpad</p>
+              <p>Amazon Business</p>
+              <p>Handlooms and Handicrafts</p>
+              <hr>
+
+
+            </div>
+          </div>
+        <img src="./images/amazon logo.jpg" alt="logo" style="margin-right: 86px;
+          width: 132px; height: 54px; margin-top: 10px;">
+         <span class="ms-1 me-5 d-flex align-items-center">Sign in › 
+            <i class="bi bi-person fs-2 me-2"></i>
+            <i class="bi bi-cart me-2 text-warning"></i>
+          </span>
+        </div>
+        <!-- SEARCH RESPONSIVE -->
+        <div class="input-group mb-2 ms-0 d-block d-md-none d-lg-none d-flex flex-nowrap" >
+            <input type="search" class="form-control " value="watch for men" placeholder="Search amazon.in"
+              aria-label="Username" aria-describedby="addon-wrapping" style="width: 450px;" />
+            <button type="button" class="btn btn-warning">🔍</button>
+        </div>
+        <div class="row bg-secondary p-1 ">
+          <span class="text-white ms-2">
+            <i class="bi bi-geo-alt "></i>
+            Delivering to Mahe 673309 - Update location ⌵
+          </span>
+        </div>
+     </div>
+  
+
+      <!-- Header -->
+    <div class="row d-none d-md-block d-lg-block " > 
+      <nav class="navbar  navbar-expand-lg navbar-dark  bg-dark" >
+        <div class="container-fluid  d-flex flex-nowrap "  >
+
+             <!-- Logo -->
+          <a class="navbar-brand  fw-bold ms-1 me-3 p-3" href="#" >
+            amazon<span class="text-warning">.in</span>
+          </a>         
+                      
+           <!-- Location -->
+          <div class=" location  text-white p-1  d-flex flex-column " style="width: 200px;"   >
+            <span class="ms-1 ">Delivering to Kochi </span>
+            <h6 class="ms-1">Update location</h6>
+          </div>
+            <!-- Search -->
+          <div class="input-group  w-50 me-1 d-flex flex-nowrap" style="flex-shrink: 0;">
+            <!-- <select
+                class="form-select"
+ 
+                aria-label="Default select example" 
+              >
+                <option selected>All</option>
+                <option value="1" style="width: 30px;">All Category</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+              </select> -->
+                   
+            <div class="btn-group">
+              <button type="button" class="btn btn-secondary rounded-end-0 dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                 All
+              </button>
+              <ul class="dropdown-menu" style="height: 300px; overflow: auto;">
+                <li><a class="dropdown-item" href="#">All Categories</a></li>
+                <li><a class="dropdown-item" href="#">Alexa Skills</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Devices</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Fashion</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Fresh</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Pharmacy</a></li>
+                <li><a class="dropdown-item" href="#">Appliances</a></li>
+                <li><a class="dropdown-item" href="#">Apps & Games</a></li>
+                <li><a class="dropdown-item" href="#">Audible Audiobooks</a></li>
+                <li><a class="dropdown-item" href="#">Baby</a></li>
+                <li><a class="dropdown-item" href="#">Beauty</a></li>
+                <li><a class="dropdown-item" href="#">Books</a></li>
+                <li><a class="dropdown-item" href="#">Car & Motorbike</a></li>
+                <li><a class="dropdown-item" href="#">Clothing & Accessories</a></li>
+                <li><a class="dropdown-item" href="#">Collectibles</a></li>
+                <li><a class="dropdown-item" href="#">Computers & Accessories</a></li>
+                <li><a class="dropdown-item" href="#">Deals</a></li>
+                <li><a class="dropdown-item" href="#">Electronics</a></li>
+                <li><a class="dropdown-item" href="#">Furniture</a></li>
+                <li><a class="dropdown-item" href="#">Garden & Outdoors</a></li>
+                <li><a class="dropdown-item" href="#">All Categories</a></li>
+                <li><a class="dropdown-item" href="#">Alexa Skills</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Devices</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Fashion</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Fresh</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Pharmacy</a></li>
+                <li><a class="dropdown-item" href="#">Appliances</a></li>
+                <li><a class="dropdown-item" href="#">Apps & Games</a></li>
+                <li><a class="dropdown-item" href="#">Audible Audiobooks</a></li>
+                <li><a class="dropdown-item" href="#">Baby</a></li>
+                <li><a class="dropdown-item" href="#">Beauty</a></li>
+                <li><a class="dropdown-item" href="#">Books</a></li>
+                <li><a class="dropdown-item" href="#">Car & Motorbike</a></li>
+                <li><a class="dropdown-item" href="#">Clothing & Accessories</a></li>
+                <li><a class="dropdown-item" href="#">Collectibles</a></li>
+                <li><a class="dropdown-item" href="#">Computers & Accessories</a></li>
+                <li><a class="dropdown-item" href="#">Deals</a></li>
+                <li><a class="dropdown-item" href="#">Electronics</a></li>
+                <li><a class="dropdown-item" href="#">Furniture</a></li>
+              </ul>
+            </div>
+
+              <!-- <div class="dropdown">
+              <button class="btn btn-secondary  dropdown-toggle rounded-start rounded-0 " type="button"
+                data-bs-toggle="dropdown" aria-expanded="false">
+                All
+              </button>
+              <ul class="dropdown-menu" style="height: 300px; overflow: auto;">
+                <li><a class="dropdown-item" href="#">All Categories</a></li>
+                <li><a class="dropdown-item" href="#">Alexa Skills</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Devices</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Fashion</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Fresh</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Pharmacy</a></li>
+                <li><a class="dropdown-item" href="#">Appliances</a></li>
+                <li><a class="dropdown-item" href="#">Apps & Games</a></li>
+                <li><a class="dropdown-item" href="#">Audible Audiobooks</a></li>
+                <li><a class="dropdown-item" href="#">Baby</a></li>
+                <li><a class="dropdown-item" href="#">Beauty</a></li>
+                <li><a class="dropdown-item" href="#">Books</a></li>
+                <li><a class="dropdown-item" href="#">Car & Motorbike</a></li>
+                <li><a class="dropdown-item" href="#">Clothing & Accessories</a></li>
+                <li><a class="dropdown-item" href="#">Collectibles</a></li>
+                <li><a class="dropdown-item" href="#">Computers & Accessories</a></li>
+                <li><a class="dropdown-item" href="#">Deals</a></li>
+                <li><a class="dropdown-item" href="#">Electronics</a></li>
+                <li><a class="dropdown-item" href="#">Furniture</a></li>
+                <li><a class="dropdown-item" href="#">Garden & Outdoors</a></li>
+
+
+                <li><a class="dropdown-item" href="#">All Categories</a></li>
+                <li><a class="dropdown-item" href="#">Alexa Skills</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Devices</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Fashion</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Fresh</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Pharmacy</a></li>
+                <li><a class="dropdown-item" href="#">Appliances</a></li>
+                <li><a class="dropdown-item" href="#">Apps & Games</a></li>
+                <li><a class="dropdown-item" href="#">Audible Audiobooks</a></li>
+                <li><a class="dropdown-item" href="#">Baby</a></li>
+                <li><a class="dropdown-item" href="#">Beauty</a></li>
+                <li><a class="dropdown-item" href="#">Books</a></li>
+                <li><a class="dropdown-item" href="#">Car & Motorbike</a></li>
+                <li><a class="dropdown-item" href="#">Clothing & Accessories</a></li>
+                <li><a class="dropdown-item" href="#">Collectibles</a></li>
+                <li><a class="dropdown-item" href="#">Computers & Accessories</a></li>
+                <li><a class="dropdown-item" href="#">Deals</a></li>
+                <li><a class="dropdown-item" href="#">Electronics</a></li>
+                <li><a class="dropdown-item" href="#">Furniture</a></li>
+              </ul>
+            </div> -->
+            <input type="search" class="form-control " value="watch for men" placeholder="Search amazon.in"
+              aria-label="Username" aria-describedby="addon-wrapping" style="width: 450px;" />
+            <button type="button" class="btn btn-warning">🔍</button>
+          </div>
+         
+          <!-- Language -->
+              <div class="btn-group">
+              <button type="button" class="btn btn-secondary   dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                 EN
+              </button>
+                <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">English</a></li>
+              <li><a class="dropdown-item" href="#">Hindi</a></li>
+              <li><a class="dropdown-item" href="#">Malayalam</a></li>
+            </ul>
+            </div>
+
+    
+            <!-- Account -->
+          <div class="account text-white d-flex flex-column ms-2">
+            <span>Sign in </span>
+            <span>Account & Lists </span>
+            <div class="dropdown me-3 ">
+              <div class="top text-dark d-flex flex-column justify-content-center align-items-center mt-3">
+                <button class="btn btn-warning w-50">Sign in</button>
+                <span>New customer? <a href="#">Start here.</a></span>
+              </div>
+              <hr>
+              <div class="content text-secondary d-flex ">
+                <div class="left ms-3 d-flex flex-column g-3 ">
+                  <h2 class="text-dark">Your Lists</h2>
+                  <span>Create a Wish List</span>
+                  <span>Wish from Any Website</span>
+                  <span>Baby Wishlist</span>
+                  <span>Discover Your Style</span>
+                  <span>Explore Showroom</span>
+                </div>
+                <div class="right d-flex flex-column">
+                  <h2 class="text-dark">Your Account</h2>
+                  <span class="fs-6">Your Account</span>
+                  <span>Your Orders</span>
+                  <span>Your Wish List</span>
+                  <span>Keep shopping for</span>
+                  <span>Your Recommendations</span>
+                  <span>Your Prime Membership</span>
+                  <span>Your Prime Video</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Returns -->
+          <div class=" returns d-block d-md-none d-lg-block text-white  p-1 d-flex flex-column justify-content-center align-items-center  ms-3">
+            <span>Returns </span>
+            <h6>&Orders</h6>
+          </div>
+          <!-- Cart -->
+          <div class=" cart d-block d-md-none d-lg-block text-white p-3 ms-3 me-3">
+            <span class="fw-bold">Cart</span>
+          </div>
+        </div>
+      </nav>
+    </div>
+      <!-- Navigation -->
+    <div class="row d-none d-md-block">
+      <nav class="navbar navbar-dark bg-secondary" >
+        <div class="container-fluid d-flex flex-nowrap  " style="flex-shrink: 1;  overflow:hidden; ">
+           <button class="navbar-toggler border-none" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasScrolling" aria-controls="offcanvasScrolling">
+            <span class="navbar-toggler-icon"></span>All
+          </button>
+          <div class="offcanvas offcanvas-start" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1"
+            id="offcanvasScrolling" aria-labelledby="offcanvasScrollingLabel">
+            <div class="offcanvas-header  text-white">
+              <i class="bi bi-person-circle me-2"></i>
+              <h3 class="offcanvas-title" id="offcanvasScrollingLabel">
+                Hello , Sign in
+              </h3>
+              <button type="button" class="btn-close " data-bs-dismiss="offcanvas" data-bs-theme="dark"
+                aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body ms-3">
+
+              <h4> Trending</h4>
+              <p>Best Sellers</p>
+              <p>New Releases</p>
+              <hr>
+
+              <h4>Digital Content and Devices</h4>
+              <p>Echo & Alexa</p>
+              <p>Fire TV</p>
+              <p>Kindle E-Readers & eBooks</p>
+              <p>Audible Audiobooks</p>
+              <p>Amazon Prime Video</p>
+              <p>Amazon Music</p>
+              <hr>
+
+              <h4>Shop by Category</h4>
+              <p>Mobiles , Computers</p>
+              <p>TV , Appliances , Electronics</p>
+              <p>Men's Fashion</p>
+              <p>Women's Fashion</p>
+              <hr>
+
+              <h4>Programmes & Features </h4>
+              <p>Gift Cards & Mobile Recharge </p>
+              <p>Amazon Launchpad</p>
+              <p>Amazon Business</p>
+              <p>Handlooms and Handicrafts</p>
+              <hr>
+
+
+            </div>
+          </div>
+
+          <ul class="nav flex-nowrap ">
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Amazon miniTV</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Sell</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Today's Deals</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Mobiles</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Prime</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Electronics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">customer service</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">New Releases</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Fashion</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Home & Kitchen</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+      <!--SORT-->
+    <div class="row shadow-sm p-3 mb-3 bg-body-tertiary rounded " style="height: 60px;">
+      <div class="col-12 d-flex justify-content-between ">
+          <p class="text-secondary">1-24 of over 30,000 results for
+            <span class="text-warning ">"Women Handbags"</span>
+          </p>
+        <div class="input-group  flex-nowrap " style="width: 200px; height: 35px;">
+          <span class="input-group-text bg-light  " id="addon-wrapping">sort by:</span>
+          <select class="form-select " style="width: 25px;" aria-label="Default select example">
+            <option selected>featured</option>
+            <option value="1">Price:Low to High</option>
+            <option value="2">Price:High to Low</option>
+            <option value="3">Avg.Customer Review</option>
+            <option value="4">Newest Arrivals</option>
+            <option value="5">Best Sellers</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <!-- MAIN -->
+    <div class="row d-flex justify-content-center" style="cursor: pointer;">
+      <!-- SIDEBAR -->
+      <div class="col-2  d-none d-sm-none d-md-block">
+        <!-- category -->
+        <div class="  row  mb-2 d-flex flex-column">
+          <h6 class="fw-bold">Category</h6>
+          <a href="#" class="text-decoration-none text-dark  mb-1" >Women's Handbags</a>
+          <a href="#" class="text-decoration-none text-dark  mb-1">Shoulder Bags</a>
+          <a href="#" class="text-decoration-none text-dark  mb-1">65Totes</a>
+          <a href="#" class="text-decoration-none text-dark mb-1"> Satchels</a>
+          <a href="#" class="text-decoration-none text-dark ">Clutches</a>
+        </div>
+
+        <!-- Customer Review -->
+        <div class=" row   mb-4">
+          <h6 class="fw-bold">Customer Reviews</h6>
+          <span class="text-warning">★★★★★</span>
+          <span class="text-warning">★★★★☆ & Up</span>
+          <span class="text-warning">★★★☆☆ & Up</span>
+          <span class="text-warning">★★☆☆☆ & Up</span>
+        </div>
+
+        <!-- Brand -->
+        <div class=" row  mb-4">
+          <h6 class="fw-bold ">Brand</h6>
+          <div class="form-check ms-1">
+            <input class="form-check-input " type="checkbox" id="lavie">
+            <label class="form-check-label" for="lavie">Lavie</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Caprese</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="baggit">
+            <label class="form-check-label" for="baggit">Baggit</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="zouk">
+            <label class="form-check-label" for="zouk">Zouk</label>
+          </div>
+        </div>
+
+        <!-- Price -->
+        <div class="row  mb-4">
+          <h6 class="fw-bold">Price</h6>
+          <p class=" text-decoration-none text-dark  mb-1"> Under ₹500</p>
+          <p class=" text-decoration-none text-dark mb-1">₹500 - ₹1,000</p>
+          <p class=" text-decoration-none text-dark  mb-1">₹1,000 - ₹2,000</p>
+          <p class=" text-decoration-none text-dark ">Over ₹2,000</p>
+        </div>
+
+        <!-- Deals -->
+        <div class=" row mb-4">
+          <h6 class="fw-bold">Deals & Discounts</h6>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="deal1">
+            <label class="form-check-label" for="deal1"> Today's Deals</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="deal2">
+            <label class="form-check-label" for="deal2">10% Off or More</label>
+          </div>
+
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="deal3">
+            <label class="form-check-label" for="deal3">25% Off or More</label>
+          </div>
+        </div>
+
+        <!-- Availability -->
+        <div class=" row mb-4">
+          <h6 class="fw-bold">Availability</h6>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="stock">
+            <label class="form-check-label" for="stock">Include Out of Stock</label>
+          </div>
+        </div>
+
+        <!-- Brand Materials -->
+        <div class=" row  mb-4">
+          <h6 class="fw-bold">Brand Material</h6>
+          <div class="form-check ms-1  ">
+            <input class="form-check-input " type="checkbox" id="lavie">
+            <label class="form-check-label" for="lavie">Metal</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Stainless Steel</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="baggit">
+            <label class="form-check-label" for="baggit">Leather</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="zouk">
+            <label class="form-check-label" for="zouk">Ceramic</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="zouk">
+            <label class="form-check-label" for="zouk">Nylon</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="zouk">
+            <label class="form-check-label" for="zouk">Plastic</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="zouk">
+            <label class="form-check-label" for="zouk">Resin</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Rubber</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Silicone</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Silver</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Titanium</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Tungsten</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Yellow Gold</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Acrylic</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Alloy Steel</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Aluminium</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Carbon Fibre</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Gold</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Poly Carbonate</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Poly Urethane</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Polyvinyl Chloride</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Sandal Wood</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Sterling Silver</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Wood</label>
+          </div>
+        </div>
+
+        <!-- Amazon Fashion -->
+        <div class=" row  mb-4">
+          <h6 class="fw-bold ">Amazon Fashion</h6>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="lavie">
+            <label class="form-check-label" for="lavie">Top Brands</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="caprese">
+            <label class="form-check-label" for="caprese">Made for Amazon</label>
+          </div>
+          <div class="form-check ms-1">
+            <input class="form-check-input" type="checkbox" id="baggit">
+            <label class="form-check-label" for="baggit">Premium Brands</label>
+          </div>
+        </div>
+
+        <!-- Band Color -->
+        <div class=" row d-flex mb-4">
+          <h5 class="fw-bold mb-3">Band Colour</h5>
+          <div class="d-flex flex-wrap gap-1">
+            <div class="border" style="width:35px;height:30px;background:#111;"></div>
+            <div class="border" style="width:35px;height:30px;background:#f5f5f5;"></div>
+            <div class="border" style="width:35px;height:30px;background:#8B5A2B;"></div>
+            <div class="border" style="width:35px;height:30px;background:#CFC6A5;"></div>
+            <div class="border" style="width:35px;height:30px;background:#C40000;"></div>
+            <div class="border" style="width:35px;height:30px;background:#F8C9C9;"></div>
+            <div class="border" style="width:35px;height:30px;background:#FFA53A;"></div>
+            <div class="border" style="width:35px;height:30px;background:#FFE733;"></div>
+            <div class="border" style="width:35px;height:30px;background:#FFFDEB;"></div>
+            <div class="border" style="width:35px;height:30px;background:#66C20A;"></div>
+            <div class="border" style="width:35px;height:30px;background:#1F5AA8;"></div>
+            <div class="border" style="width:35px;height:30px;background:#7A2DD8;"></div>
+            <div class="border" style="width:35px;height:30px;background:#D8C47A;"></div>
+            <div class="border" style="width:35px;height:30px;background:#DDDDDD;"></div>
+            <!-- Multi-colour -->
+            <div class="border d-flex flex-wrap p-0" style="width:35px;height:30px;">
+              <div style="width:50%;height:50%;background:red;"></div>
+              <div style="width:50%;height:50%;background:orange;"></div>
+              <div style="width:50%;height:50%;background:#0d47a1;"></div>
+              <div style="width:50%;height:50%;background:#66bb00;"></div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+       <!-- CONTENT -->
+      <div class="col-10">
+        <!-- BRAND -->
+        <div class="row  rounded p-3 align-items-center mb-4">
+          <!-- IMAGE -->
+          <div class="col-md-2 text-center">
+            <img src="images/horizon.png" class="img-fluid" alt="" />
+          </div>
+          <!-- DESCRIPTION -->
+          <div class="col-md-10">
+            <h3>Stylish Premium Watches for Men</h3>
+            <p class="text-secondary mb-0"> Sponsored |
+              <a href="#" class="text-decoration-none"> Shop HORIZEN → </a>
+            </p>
+          </div>
+        </div>
+        <!-- PRODUCTS -->
+        <div class="row" >
+          <!-- BANNER -->
+          <div class="row d-flex g-1 flex-nowrap" style="overflow: auto;">
+            <!-- BANNER-1 -->
+            <div class="card ms-0" style="max-width: 520px">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="images/watch-0.webp" class="img-fluid rounded-start" alt="watch"/>
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body d-flex flex-column mt-5">
+                    <h5 class="card-title mb-1">
+                      HORIZEN Stainless Steel Chronograph Luxury Analogue...
+                    </h5>
+                    <span class="card-text fs-6">4.1<span class="text-danger">★★★★☆ </span>(122)</span>
+                      <h6 class="card-text fs-4 mb-1">
+                        ₹3,290<sup class="fw-normal fs-6">00</sup>
+                      </h6>
+                      <span class="text-body-secondary">M.R.P <strike>₹4,690.00</strike></span>
+                    </div>
+                </div>
+              </div>
+            </div>
+            <!-- BANNER-2 -->
+            <div class="card ms-0" style="max-width: 520px">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="images/watch-2.webp" class="img-fluid rounded-start" alt="watch" />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body d-flex flex-column mt-5">
+                    <h5 class="card-title mb-1">
+                      HORIZEN Chronograph Stainless Steel Analogue Lux...
+                    </h5>
+                    <span class="card-text fs-6">4.2<span class="text-danger">★★★★☆ </span>(28)</span>
+                    <h6 class="card-text fs-4 mb-1">
+                      ₹3,190<sup class="fw-normal fs-6">00</sup>
+                    </h6>
+                    <span class="text-body-secondary" >M.R.P <strike>₹4,690.00</strike></span >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- SHOWING PRODUCT NEAR ME -->
+          <div class="row mt-3 mb-0">
+            <p class="fs-4 mb-0">
+              Showing products near you, with fast delivery
+            </p>
+            <a href="#" class="text-decoration-none  fs-6">
+              See all products, across price ranges.
+            </a>
+          </div>
+          <!-- PRODUCT-CARDS -->
+          <div class="row d-flex justify-content-center align-items-center">
+            <!-- 1ST-ROW -->
+            <div class="row row-cols-1 row-cols-md-3  mt-0 g-2">
+              <!-- card-1 -->
+              <div class="col">
+                <div class="card  ">
+                  <img src="images/smartwatch.webp" class="card-img-top " alt="...">
+                  <div class="d-flex mt-2 ms-3 mb-0">
+                    <span>Sponsored</span>
+                    <span class="mx-1 mt-1 rounded-circle bg-secondary text-white d-flex justify-content-center align-items-center"
+                      style="width:16px;height:16px;font-size:11px;">i
+                    </span>
+                  </div>
+                  <div class="card-body mt-0 mb-0">
+                    <h6 class="card-title  mb-1 fs-5  fs-3 ">Noise</h6>
+                    <p class="card-text fs-6 mb-1 fw-medium ">Noise Pro 6R 1.46" AMOLED Smart Watch, 1000 NITS, powered by
+                      AI pro</p>
+                    <span class="card-text mb-1  fs-6">3.9 <span class="text-warning">★★★★☆ </span><a href=""
+                      class="text-decoration-none">(5.6k)</a></span>
+                    <p class="text-body-secondary mb-1">100+ brought in last month</p>
+                    <h6 class="card-text fs-3 mt-2">₹7,999 <span class="fw-normal   fs-6">M.R.P <strike>₹10,999</strike>
+                      (32% off)</span></h6>
+                    <div class="d-flex flex-column mt-2">
+                      <span class="text-body-secondary ">Flat INR 1000 Off on All BanksCar..</span>
+                      <span class="fw-normal mt-2">FREE delivery <span class="fw-bold">Thur, 23 july</span></span>
+                    </div>
+                  </div>
+                  <button type="button" class="btn btn-warning rounded-pill p-1 mt-0 mb-5 ms-2 me-2">Add to Cart</button>
+                </div>
+              </div>
+              <!-- card-2 -->
+              <div class="col">
+                <div class="card  ">
+                  <img src="images/watch-3.jpg" class="card-img-top" alt="...">
+                  <div class="d-flex mt-2 ms-3 mb-0 ">
+                    <span>Sponsored</span>
+                    <span class="mx-1 mt-1 rounded-circle bg-secondary text-white d-flex justify-content-center align-items-center"
+                      style="width:16px;height:16px;font-size:11px;">
+                      i
+                    </span>
+                  </div>
+                  <div class="card-body mt-0 mb-0 ">
+                    <h6 class="card-title  mb-1 fs-4 ">BRUNO MILANO</h6>
+                    <p class="card-text fs-6 mb-1 fw-medium ">BRUNO MILANO Elegant Masterpiece Luxury Watch for Men and
+                      Boys
+                    </p>
+                    <span class="card-text mb-1  fs-6">4.1 <span class="text-warning">★★★★☆ </span><a href=""
+                      class="text-decoration-none">(432)</a>
+                    </span>
+                    <p class="text-body-secondary mb-2">50+ brought in last month</p>
+                    <button type="button" class="btn btn-danger mb-1">Limited Time Deal</button>
+                    <h6 class="card-text fs-3 mb-1 mt-1 ">₹3,597 <span class="fw-normal   fs-6">M.R.P
+                      <strike>₹6,999</strike> (49% off)</span></h6>
+                    <div class="d-flex flex-column">
+                      <span class="text-body-secondary ">Up to 5% back with Amazon Pay</span>
+                      <span class="fw-normal mt-2">FREE delivery <span class="fw-bold">Thur, 23 july</span></span>
+                    </div>
+                  </div>
+                  <button type="button" class="btn btn-warning rounded-pill p-1   mb-5 ms-2 me-2 ">Add to Cart</button>
+                </div>
+              </div>
+              <!-- card-3 -->
+              <div class="col">
+                <div class="card ">
+                  <img src="images/watch-6.webp" class="card-img-top" alt="...">
+                  <div class="d-flex mt-2 ms-3 mb-0">
+                    <span>Sponsored</span>
+                    <span class="mx-1 mt-1 rounded-circle bg-secondary text-white d-flex justify-content-center align-items-center"
+                     style="width:16px;height:16px;font-size:11px;">
+                     i
+                    </span>
+                  </div>
+                  <div class="card-body mt-0 mb-0 ">
+                    <h6 class="card-title  mb-1 fs-4 ">Noise</h6>
+                    <p class="card-text fs-6 mb-1 fw-medium ">NoiseFit Halo 1.43" AMOLED Display, Bluetooth Calling Round
+                      Dial Smart Watch
+                    </p>
+                    <span class="card-text mb-1  fs-6">4.0 <span class="text-warning">★★★★☆ </span><a href=""
+                      class="text-decoration-none">(12.6k)</a></span>
+                    <p class="text-body-secondary mb-1">50+ brought in last month</p>
+                    <h6 class="card-text fs-3 ">₹2,999 <span class="fw-normal fs-6">M.R.P <strike>₹7,999</strike> (63%
+                      off)</span>
+                    </h6>
+                    <div class="d-flex flex-column">
+                      <span class="text-body-secondary ">Up to 5% back with Amazon Pay</span>
+                      <span class="fw-normal mt-2">FREE delivery <span class="fw-bold">Wed, 22 july</span></span>
+                    </div>
+                  </div>
+                  <button type="button" class="btn btn-warning rounded-pill p-1  mb-5 ms-2 me-2 ">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+            <!-- 2ND-ROW -->
+            <div class="row row-cols-1 row-cols-md-3 g-2">
+              <!-- card-4 -->
+              <div class="col">
+                <div class="card ">
+                  <img src="images/watch-7.webp" class="card-img-top" alt="...">
+                  <div class="d-flex mt-2 ms-3 mb-0">
+                    <span>Sponsored</span>
+                    <span  class="mx-1 mt-1 rounded-circle bg-secondary text-white d-flex justify-content-center align-items-center"
+                      style="width:16px;height:16px;font-size:11px;">
+                     i
+                    </span>
+                  </div>
+                  <div class="card-body mt-0 mb-0 ">
+                    <h6 class="card-title  mb-1 fs-4 ">Matrix</h6>
+                    <p class="card-text fs-6 mb-1 fw-medium ">Matrix Black, Blue, White Dial, Day & Date Functioning,
+                      Stainless Steel Strap Analog Watch for Men & Women</p>
+                    <span class="card-text mb-1  fs-6">3.7 <span class="text-warning">★★★★☆ </span><a href=""
+                      class="text-decoration-none">(2,973)</a></span>
+                    <p class="text-body-secondary mb-2">3k+ brought in last month</p>
+                    <button type="button" class="btn btn-danger mb-1">Limited Time Deal</button>
+                    <h6 class="card-text fs-3 ">₹295 <span class="fw-normal fs-6">M.R.P <strike>₹2,499</strike> (88%
+                      off)</span></h6>
+                    <div class="d-flex flex-column">
+                      <div>
+                        <span class="p-1 fw-medium" style="background-color: lightgreen;">Savings</span>
+                        <span class="fw-medium">Buy 2 items, get 5% off</span>
+                      </div>
+                      <span class="fw-normal mt-2 mb-1">FREE delivery <span class="fw-bold">Wed, 22 july </span>on First
+                        Order</span>
+                    </div>
+                  </div>
+                  <button type="button" class="btn btn-warning rounded-pill p-1  mb-5 ms-2 me-2 ">Add to Cart</button>
+                </div>
+              </div>
+              <!-- card-5 -->
+              <div class="col">
+                <div class="card ">
+                  <img src="images/watch-8.webp" class="card-img-top" alt="...">
+                  <div class="d-flex mt-2 ms-3 mb-0">
+                    <span>Sponsored</span>
+                    <span
+                     class="mx-1 mt-1 rounded-circle bg-secondary text-white d-flex justify-content-center align-items-center"
+                     style="width:16px;height:16px;font-size:11px;">
+                     i
+                    </span>
+                  </div>
+                  <div class="card-body mt-0 mb-0 ">
+                    <h6 class="card-title  mb-1 fs-4 ">Generic</h6>
+                    <p class="card-text fs-6 mb-1 fw-medium ">Men's Premium Analog Watch with Roman Number Markers and
+                      Stainless Steel Chain Strap</p>
+                    <span class="card-text mb-1  fs-6">3.5 <span class="text-warning">★★★★☆ </span><a href=""
+                      class="text-decoration-none">(8)</a></span>
+                      <!-- <p class="text-body-secondary mb-1">50+ brought in last month</p> -->
+                    <h6 class="card-text mt-3 fs-3 ">₹179 <span class="fw-normal fs-6">M.R.P <strike>₹499</strike> (64%
+                      off)</span></h6>
+                    <div class="d-flex flex-column">
+                      <span class="text-body-secondary ">Up to 5% back with Amazon Pay</span>
+                      <span class="fw-normal mt-2 mb-1">FREE delivery <span class="fw-bold">Mon, 27 july </span></span>
+                    </div>
+                  </div>
+                  <button type="button" class="btn btn-warning rounded-pill p-1  mb-5 ms-2 me-2 ">Add to Cart</button>
+                </div>
+              </div>
+              <!-- card-6 -->
+              <div class="col">
+                <div class="card ">
+                  <img src="images/watch-9.webp" class="card-img-top" alt="...">
+                  <div class="d-flex mt-2 ms-3 mb-0">
+                    <span>Sponsored</span>
+                    <span
+                      class="mx-1 mt-1 rounded-circle bg-secondary text-white d-flex justify-content-center align-items-center"
+                      style="width:16px;height:16px;font-size:11px;">
+                      i
+                    </span>
+                  </div>
+                  <div class="card-body mt-0 mb-0 ">
+                    <h6 class="card-title  mb-1 fs-4 ">Matrix</h6>
+                    <p class="card-text fs-6 mb-1 fw-medium ">Matrix Antique Day & Date Leather Strap Analog Silicone
+                      Watch For Men & Boys - Black</p>
+                    <span class="card-text mb-1  fs-6">3.8<span class="text-warning">★★★★☆ </span><a href=""
+                      class="text-decoration-none">(2,351)</a></span>
+                    <p class="text-body-secondary mb-1">800+ brought in last month</p>
+                    <h6 class="card-text  fs-3 ">₹285 <span class="fw-normal fs-6">M.R.P <strike>₹1,999</strike> (86%
+                      off)</span></h6>
+                    <div class="d-flex flex-column">
+                      <div>
+                        <span class=" p-1 fw-medium " style="background-color:lightgreen;">You pay ₹270.75</span>
+                        <span class="fw-medium">with Coupon</span>
+                      </div>
+                      <span class="fw-normal mt-2 mb-1">FREE delivery <span class="fw-bold">Wed, 22 Jul</span>on First
+                        Order</span>
+                    </div>
+                  </div>
+                  <button type="button" class="btn btn-warning rounded-pill p-1  mb-5 ms-2 me-2">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
